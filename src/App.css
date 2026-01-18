@@ -1,0 +1,26 @@
+.dark {
+  color: #ffe9e9;
+  background: #303235;
+}
+
+.light {
+  color: #303235;
+  background: #ffe9e9;
+}
+
+.pic {
+  width: 300px;
+  aspect-ratio: 1 / 1;
+  img {
+    width: 100%;
+    border-radius: 500px;
+    height: 100%;
+  }
+}
+
+button {
+  width: 500px;
+  height: 150px;
+  font-size: 32px;
+  border: 2px solid white;
+}
